@@ -16,7 +16,7 @@
     "dev": "http-server -c-1"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.3",
+    "@tailwindcss/cli": "^4.3.5",
     "http-server": "^14.1.1",
     "tailwindcss": "^4.3.3"
   },
