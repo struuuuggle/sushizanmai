@@ -13,11 +13,11 @@
     "build:css": "tailwindcss -i ./css/input.css -o ./css/style.css --minify",
     "build:js": "mkdir -p js/vendor && cp node_modules/d3/dist/d3.min.js js/vendor/d3.min.js",
     "watch:css": "tailwindcss -i ./css/input.css -o ./css/style.css --watch",
-    "dev": "http-server -c-1"
+    "dev": "serve ."
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
-    "http-server": "^14.1.1",
+    "serve": "^14.2.8",
     "tailwindcss": "^4.3.5"
   },
   "dependencies": {
