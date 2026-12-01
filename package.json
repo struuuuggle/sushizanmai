@@ -18,9 +18,9 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "http-server": "^14.1.1",
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.5"
   },
   "dependencies": {
-    "d3": "^7.9.0"
+    "d3": "^7.9.2"
   }
 }
